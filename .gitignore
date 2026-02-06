@@ -1,3 +1,6 @@
 .vscode
 __pycache__
 *.pth
+*build
+*libtorch
+*.png
